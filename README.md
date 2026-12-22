@@ -1,3 +1,5 @@
+> **Archived.** This Go library is retired. Use the Rust replacement: [dobbo-ca/arborist-rs](https://github.com/dobbo-ca/arborist-rs).
+
 # gositter
 
 A Go port of the tree-sitter parser runtime, version 0.25.0. No cgo.
